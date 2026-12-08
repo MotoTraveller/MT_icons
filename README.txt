@@ -1,1 +1,1 @@
-27 stilisierte Haendlericons, 40x40 PNG. Aus KI-generierter Bildtafel ausgeschnitten. Keine offiziellen oder markenrechtlich verifizierten Logos. Auswahl ist eine praktische Startliste, keine verifizierte vollstaendige Liste aller Haendler mit mehr als 100 Filialen.
+27 stilisierte Haendlericons, 40x40 PNG. Aus KI-generierter Bildtafel ausgeschnitten. Keine offiziellen oder markenrechtlich verifizierten Logos. 
