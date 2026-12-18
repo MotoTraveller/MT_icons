@@ -1,0 +1,1 @@
+some icons for mapping
